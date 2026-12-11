@@ -36,7 +36,7 @@
   "homepage": "https://github.com/excaliburjs/excalibur-perlin#readme",
   "devDependencies": {
     "@playwright/test": "1.66.0",
-    "@types/node": "22.20.8",
+    "@types/node": "26.6.12",
     "@vitest/browser-playwright": "5.1.2",
     "excalibur": "0.33.0-alpha.308",
     "pixelmatch": "7.2.0",
